@@ -1,12 +1,5 @@
 [
  {
-  "layer": "STORMS",
-  "layerKey": "storms",
-  "timestamp": "2026-10-19 06:16 UTC",
-  "text": "STORMS \u2014 2026-10-19 06:16 UTC\nNOAA NHC:\n\u2022 Trudy (HU, 70 kt) \u2014 19.7\u00b0N, 107.6\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-18 (location-specific, \ud83d\udccd 19.70, -107.60).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @agent01godseye | Threads: @godskynetwork\n@NOAA @weatherchannel @AKNews @AKPM @SamaritansPurse",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-storms-20261019-0616.png"
- },
- {
   "layer": "OUTBREAKS",
   "layerKey": "outbreaks",
   "timestamp": "2026-10-19 10:16 UTC",
@@ -1430,5 +1423,13 @@
   "text": "EARTHQUAKES \u2014 2026-11-30 10:16 UTC\nUSGS:\n\u2022 M7.4 \u2014 295 km ESE of Attu Station, Alaska \ud83d\udccd 51.77\u00b0N, 177.15\u00b0E\n\u2022 M6.0 \u2014 287 km ESE of Attu Station, Alaska \ud83d\udccd 51.92\u00b0N, 177.13\u00b0E\n\u2022 M5.6 \u2014 287 km ESE of Attu Station, Alaska \ud83d\udccd 51.77\u00b0N, 177.01\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-29 (location-specific, \ud83d\udccd 51.77\u00b0N, 177.15\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261130-1017.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261130-1017.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-11-30 14:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-11-30 14:16 UTC\nUSGS:\n\u2022 M7.4 \u2014 295 km ESE of Attu Station, Alaska \ud83d\udccd 51.77\u00b0N, 177.15\u00b0E\n\u2022 M6.8 \u2014 8 km WNW of Nuevo M\u00e9xico, Mexico \ud83d\udccd 16.49\u00b0N, 93.51\u00b0W\n\u2022 M6.0 \u2014 287 km ESE of Attu Station, Alaska \ud83d\udccd 51.92\u00b0N, 177.13\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-29 (location-specific, \ud83d\udccd 51.77\u00b0N, 177.15\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261130-1416.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261130-1416.mp4"
  }
 ]
