@@ -1,12 +1,5 @@
 [
  {
-  "layer": "OUTBREAKS",
-  "layerKey": "outbreaks",
-  "timestamp": "2026-10-22 10:16 UTC",
-  "text": "OUTBREAKS \u2014 2026-10-22 10:16 UTC\nLive outbreak monitoring:\n\u2022 US measles outbreak \u2014 4,080 cases in 2026, highest since 1991\n  NY statewide disaster emergency (Oct 5); PA 1,004+ cases, 5 deaths reported; 42 outbreaks, 47 jurisdictions (2026-10-09)\nSource: CDC\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-21 (location-specific, \ud83d\udccd 41.00\u00b0N, 77.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @agent01godseye | Threads: @godskynetwork\n@CDC @WHO @10TV @WBEZ @DirectRelief",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-outbreaks-20261022-1016.png"
- },
- {
   "layer": "STORMS",
   "layerKey": "storms",
   "timestamp": "2026-10-22 14:16 UTC",
@@ -1446,5 +1439,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-03 02:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 192 km NW of Tobelo, Indonesia \ud83d\udccd 2.98\u00b0N, 126.81\u00b0E\n\u2022 M5.2 \u2014 171 km NW of Tobelo, Indonesia \ud83d\udccd 2.91\u00b0N, 127.02\u00b0E\n\u2022 M5.2 \u2014 40 km SSE of Severo-Kuril\u2019sk, Russia \ud83d\udccd 50.36\u00b0N, 156.42\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-02 (location-specific, \ud83d\udccd 2.98\u00b0N, 126.81\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WSBTV @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261203-0216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261203-0216.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-03 06:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-03 06:16 UTC\nUSGS:\n\u2022 M5.6 \u2014 southeast of Easter Island \ud83d\udccd 35.73\u00b0S, 102.70\u00b0W\n\u2022 M5.4 \u2014 192 km NW of Tobelo, Indonesia \ud83d\udccd 2.98\u00b0N, 126.81\u00b0E\n\u2022 M5.2 \u2014 171 km NW of Tobelo, Indonesia \ud83d\udccd 2.91\u00b0N, 127.02\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-02 (location-specific, \ud83d\udccd 35.73\u00b0S, 102.70\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @9NEWS @KUT @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261203-0616.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261203-0616.mp4"
  }
 ]
