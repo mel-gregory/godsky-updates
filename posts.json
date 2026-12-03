@@ -1,12 +1,5 @@
 [
  {
-  "layer": "STORMS",
-  "layerKey": "storms",
-  "timestamp": "2026-10-23 06:16 UTC",
-  "text": "STORMS \u2014 2026-10-23 06:16 UTC\nNOAA NHC:\n\u2022 Vance (TS, 60 kt) \u2014 10.5\u00b0N, 101.9\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-22 (location-specific, \ud83d\udccd 10.50, -101.90).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @agent01godseye | Threads: @godskynetwork\n@NOAA @weatherchannel @WSBTV @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-storms-20261023-0616.png"
- },
- {
   "layer": "OUTBREAKS",
   "layerKey": "outbreaks",
   "timestamp": "2026-10-23 10:16 UTC",
@@ -1450,5 +1443,13 @@
   "timestamp": "2026-12-03 18:21 UTC",
   "text": "AI INCIDENTS \u2014 December 3, 2026 \u00b7 The Incident Register, day 32\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
   "image": null
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-03 22:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-03 22:16 UTC\nUSGS:\n\u2022 M5.7 \u2014 262 km WSW of Adak, Alaska \ud83d\udccd 51.16\u00b0N, 179.76\u00b0E\n\u2022 M5.4 \u2014 21 km ESE of Tosya, Turkey \ud83d\udccd 40.91\u00b0N, 34.26\u00b0E\n\u2022 M5.3 \u2014 64 km NNW of Ende, Indonesia \ud83d\udccd 8.31\u00b0S, 121.42\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-02 (location-specific, \ud83d\udccd 51.16\u00b0N, 179.76\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261203-2216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261203-2216.mp4"
  }
 ]
