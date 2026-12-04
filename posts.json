@@ -2,13 +2,6 @@
  {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
-  "timestamp": "2026-10-23 22:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-10-23 22:16 UTC\nUSGS:\n\u2022 M5.7 \u2014 61 km WNW of Leni, Italy \ud83d\udccd 38.72\u00b0N, 14.15\u00b0E\n\u2022 M5.2 \u2014 50 km WNW of Malfa, Italy \ud83d\udccd 38.78\u00b0N, 14.31\u00b0E\n\u2022 M5.1 \u2014 72 km ENE of Noda, Japan \ud83d\udccd 40.42\u00b0N, 142.57\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-22 (location-specific, \ud83d\udccd 38.72\u00b0N, 14.15\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @agent01godseye | Threads: @godskynetwork\n@USGS @10TV @WBEZ @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261023-2216.png"
- },
- {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
   "timestamp": "2026-10-24 02:16 UTC",
   "text": "EARTHQUAKES \u2014 2026-10-24 02:16 UTC\nUSGS:\n\u2022 M5.7 \u2014 61 km WNW of Leni, Italy \ud83d\udccd 38.72\u00b0N, 14.15\u00b0E\n\u2022 M5.2 \u2014 50 km WNW of Malfa, Italy \ud83d\udccd 38.78\u00b0N, 14.31\u00b0E\n\u2022 M5.1 \u2014 203 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.88\u00b0S, 165.62\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-23 (location-specific, \ud83d\udccd 38.72\u00b0N, 14.15\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @agent01godseye | Threads: @godskynetwork\n@USGS @KARE11 @WBEZ @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261024-0216.png"
@@ -1454,5 +1447,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-04 06:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 121 km S of Unalaska, Alaska \ud83d\udccd 52.78\u00b0N, 166.63\u00b0W\n\u2022 M5.0 \u2014 7 km WNW of Tonos\u00ed, Panama \ud83d\udccd 7.42\u00b0N, 80.50\u00b0W\n\u2022 M4.9 \u2014 275 km ESE of Attu Station, Alaska \ud83d\udccd 51.69\u00b0N, 176.75\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-03 (location-specific, \ud83d\udccd 52.78\u00b0N, 166.63\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @HawaiiNewsNow @HPR @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261204-0616.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261204-0616.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-04 10:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-04 10:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 121 km S of Unalaska, Alaska \ud83d\udccd 52.78\u00b0N, 166.63\u00b0W\n\u2022 M5.0 \u2014 7 km WNW of Tonos\u00ed, Panama \ud83d\udccd 7.42\u00b0N, 80.50\u00b0W\n\u2022 M4.9 \u2014 South Sandwich Islands region \ud83d\udccd 59.64\u00b0S, 23.93\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-03 (location-specific, \ud83d\udccd 52.78\u00b0N, 166.63\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @HawaiiNewsNow @HPR @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261204-1016.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261204-1016.mp4"
  }
 ]
