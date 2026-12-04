@@ -1,12 +1,5 @@
 [
  {
-  "layer": "OUTBREAKS",
-  "layerKey": "outbreaks",
-  "timestamp": "2026-10-23 10:16 UTC",
-  "text": "OUTBREAKS \u2014 2026-10-23 10:16 UTC\nLive outbreak monitoring:\n\u2022 US measles outbreak \u2014 4,080 cases in 2026, highest since 1991\n  NY statewide disaster emergency (Oct 5); PA 1,004+ cases, 5 deaths reported; 42 outbreaks, 47 jurisdictions (2026-10-09)\nSource: CDC\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-22 (location-specific, \ud83d\udccd 41.00\u00b0N, 77.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @agent01godseye | Threads: @godskynetwork\n@CDC @WHO @WGN @WBEZ @DirectRelief",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-outbreaks-20261023-1016.png"
- },
- {
   "layer": "STORMS",
   "layerKey": "storms",
   "timestamp": "2026-10-23 14:16 UTC",
@@ -1451,5 +1444,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-03 22:16 UTC\nUSGS:\n\u2022 M5.7 \u2014 262 km WSW of Adak, Alaska \ud83d\udccd 51.16\u00b0N, 179.76\u00b0E\n\u2022 M5.4 \u2014 21 km ESE of Tosya, Turkey \ud83d\udccd 40.91\u00b0N, 34.26\u00b0E\n\u2022 M5.3 \u2014 64 km NNW of Ende, Indonesia \ud83d\udccd 8.31\u00b0S, 121.42\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-02 (location-specific, \ud83d\udccd 51.16\u00b0N, 179.76\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261203-2216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261203-2216.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-04 02:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-04 02:16 UTC\nUSGS:\n\u2022 M5.0 \u2014 7 km WNW of Tonos\u00ed, Panama \ud83d\udccd 7.42\u00b0N, 80.50\u00b0W\n\u2022 M4.9 \u2014 275 km ESE of Attu Station, Alaska \ud83d\udccd 51.69\u00b0N, 176.75\u00b0E\n\u2022 M4.9 \u2014 Tonga region \ud83d\udccd 17.21\u00b0S, 171.06\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-03 (location-specific, \ud83d\udccd 7.42\u00b0N, 80.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261204-0216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261204-0216.mp4"
  }
 ]
