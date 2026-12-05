@@ -2756,6 +2756,12 @@ body.awake:not(.hero-up) #layerPanel{opacity:1;pointer-events:auto}
  color:#eef2f6;padding:9px 18px;font-size:13px;font-weight:600;text-align:center;
  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 26px rgba(0,0,0,.45)}
 #vcStatus[hidden]{display:none}
+#kbHint{position:fixed;left:50%;transform:translateX(-50%);z-index:76;pointer-events:none;
+ bottom:calc(var(--dock-h) + var(--don-h) + 112px);max-width:min(520px,92vw);
+ background:rgba(8,12,18,.88);border:1px solid rgba(126,226,168,.55);border-radius:999px;
+ color:#dffbea;padding:9px 18px;font-size:13px;font-weight:600;text-align:center;
+ -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 26px rgba(0,0,0,.45)}
+#kbHint[hidden]{display:none}
 #vcStatus .vc-heard{display:block;font-weight:400;font-size:11.5px;color:rgba(255,255,255,.62);margin-top:2px}
 @media(prefers-reduced-motion:reduce){#vcBtn.live{animation:none}}
 @media(max-width:1023px){
@@ -3093,8 +3099,10 @@ body.eg-live #earthFallback{opacity:0;visibility:hidden}
  <button type="button" id="tglNv" class="sm" aria-pressed="false" aria-label="Toggle night-vision mode">NV</button>
  <button type="button" id="tglLayers" class="sm" aria-pressed="false" aria-expanded="false" aria-controls="layerPanel" aria-label="Toggle God's Eye data layers panel">LAYERS</button>
  <button type="button" id="vcBtn" aria-pressed="false" aria-label="Voice command the globe — say: fly to a place, show traffic, turn on a layer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
+ <button type="button" id="tglKeys" class="sm" aria-pressed="false" aria-label="Toggle keyboard drive — arrow keys move the globe, plus and minus zoom, K toggles">KEYS</button>
 </div>
 <div id="vcStatus" role="status" hidden></div>
+<div id="kbHint" role="status" hidden>Keyboard drive on — hold &larr; &rarr; &uarr; &darr; to pull the planet &middot; + / &minus; zoom &middot; hold Shift for speed &middot; K or Esc to stop</div>
 <section id="layerPanel" aria-label="God's Eye live data layers" hidden>
  <div class="gl-head"><span class="gl-title">God&rsquo;s Eye layers</span><span class="gl-note">Off until tapped. Scroll for all 21 layers.<br>Key-gated feeds say so.</span><button type="button" id="glClose" aria-label="Close layers panel" style="flex:0 0 auto;width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#eef2f6;font-size:16px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;margin-left:6px">&times;</button></div>
  <div class="gl-list" id="glList">
@@ -14020,6 +14028,16 @@ var EarthGlobe=(function(){
   }
   if(!dragging&&Math.abs(vel)>0.02){rotDeg+=vel*dt;vel*=Math.exp(-2.2*dt);}else if(!dragging)vel=0;
   if(!dragging&&Math.abs(velY)>0.02){tiltDeg=clampT(tiltDeg+velY*dt);velY*=Math.exp(-2.2*dt);}else if(!dragging)velY=0;
+  if(kbOn&&!reduced){
+   var kbBst=(kbHeld.ShiftLeft||kbHeld.ShiftRight)?2.1:1,kbAny=false;
+   if(kbHeld.ArrowLeft){rotDeg+=55*kbBst*dt;kbAny=true;}
+   if(kbHeld.ArrowRight){rotDeg-=55*kbBst*dt;kbAny=true;}
+   if(kbHeld.ArrowUp){tiltDeg=clampT(tiltDeg-30*kbBst*dt);kbAny=true;}
+   if(kbHeld.ArrowDown){tiltDeg=clampT(tiltDeg+30*kbBst*dt);kbAny=true;}
+   if(kbHeld.Equal||kbHeld.NumpadAdd){userZoom=clampZ(userZoom*Math.exp(0.85*dt));zoomGoal=null;kbAny=true;}
+   if(kbHeld.Minus||kbHeld.NumpadSubtract){userZoom=clampZ(userZoom*Math.exp(-0.85*dt));zoomGoal=null;kbAny=true;}
+   if(kbAny)lastInteract=now;
+  }
   rotDeg+=rate*dt;
   if(spinGroup)spinGroup.rotation.y=THREE.MathUtils.degToRad(-90-rotDeg);
   if(tiltGroup)tiltGroup.rotation.x=THREE.MathUtils.degToRad(tiltDeg);
@@ -14218,6 +14236,53 @@ var EarthGlobe=(function(){
   lastMoveT=now;lastInteract=now;
   if(reduced&&spinGroup){spinGroup.rotation.y=THREE.MathUtils.degToRad(-90-rotDeg);if(tiltGroup)tiltGroup.rotation.x=THREE.MathUtils.degToRad(tiltDeg);renderer.render(scene,camera);}
  }
+ /* ----- keyboard drive: the KEYS toggle hands the planet to
+    the arrow keys — hold a key and the globe pulls the same way a
+    drag pulls it, no mouse needed. Plus/minus zoom, Shift goes
+    faster, K or the KEYS button toggles, Esc stops. While a key
+    is held the interaction clock stays fresh, so the idle spin
+    (and the stream's sun-lock) yield exactly as they do to a
+    drag, and resume when the keys are let go. ----- */
+ var kbOn=false,kbHeld={};
+ var kbBtn=document.getElementById("tglKeys"),kbHint=document.getElementById("kbHint");
+ function kbSet(on){
+  kbOn=on;kbHeld={};
+  if(on){tracked=null;zoomGoal=null;lastInteract=performance.now();}
+  if(kbBtn)kbBtn.setAttribute("aria-pressed",on?"true":"false");
+  if(kbHint)kbHint.hidden=!on;
+ }
+ if(kbBtn)kbBtn.addEventListener("click",function(){kbSet(!kbOn);});
+ function kbTyping(e){
+  var t=e.target;
+  return !!(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable));
+ }
+ var KB_MOVE={ArrowLeft:1,ArrowRight:1,ArrowUp:1,ArrowDown:1,Equal:1,Minus:1,NumpadAdd:1,NumpadSubtract:1,ShiftLeft:1,ShiftRight:1};
+ document.addEventListener("keydown",function(e){
+  if(kbTyping(e))return;
+  if((e.key==="k"||e.key==="K")&&!e.metaKey&&!e.ctrlKey&&!e.altKey){kbSet(!kbOn);e.preventDefault();return;}
+  if(!kbOn)return;
+  if(e.code==="Escape"){kbSet(false);return;}
+  if(!KB_MOVE[e.code])return;
+  kbHeld[e.code]=true;lastInteract=performance.now();
+  if(e.code.indexOf("Shift")!==0)e.preventDefault();
+  if(reduced){
+   /* reduced motion has no continuous loop to ride: step on
+      each keydown (the OS repeats them while the key is held) */
+   var bst=(kbHeld.ShiftLeft||kbHeld.ShiftRight)?2.1:1;
+   if(e.code==="ArrowLeft")rotDeg+=3.4*bst;
+   else if(e.code==="ArrowRight")rotDeg-=3.4*bst;
+   else if(e.code==="ArrowUp")tiltDeg=clampT(tiltDeg-2*bst);
+   else if(e.code==="ArrowDown")tiltDeg=clampT(tiltDeg+2*bst);
+   else if(e.code==="Equal"||e.code==="NumpadAdd"){userZoom=clampZ(userZoom*1.07);zoomGoal=null;}
+   else if(e.code==="Minus"||e.code==="NumpadSubtract"){userZoom=clampZ(userZoom/1.07);zoomGoal=null;}
+   if(spinGroup){spinGroup.rotation.y=THREE.MathUtils.degToRad(-90-rotDeg);if(tiltGroup)tiltGroup.rotation.x=THREE.MathUtils.degToRad(tiltDeg);}
+   if(renderer&&texReady)renderer.render(scene,camera);
+  }
+ });
+ document.addEventListener("keyup",function(e){
+  if(kbHeld[e.code]){delete kbHeld[e.code];lastInteract=performance.now();}
+ });
+ window.addEventListener("blur",function(){kbHeld={};});
  function bindHands(){
   cv.addEventListener("pointerdown",function(e){
    if(!ready)return;
