@@ -708,6 +708,17 @@ body.stageFull #stageWrap::before{content:"";position:absolute;left:0;right:0;to
 #glowKeyBtn:hover{border-color:rgba(255,255,255,.6);background:rgba(23,32,44,.55)}
 #glowKeyBtn.on{border-color:#fff;background:rgba(255,255,255,.22)}
 #glowKeyBtn .gk-dots{display:grid;grid-template-columns:1fr 1fr;gap:3.5px}
+/* keyboard-drive toggle, always on screen beside the Layers key:
+   the right-edge control cluster tucks behind the Agent Board in
+   the awake view, so this control cannot live only there */
+#kbKeyBtn{position:fixed;left:calc(64px + env(safe-area-inset-left,0px));bottom:calc(max(var(--dock-h,0px),78px) + 14px);z-index:63;
+ width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.30);
+ background:rgba(10,14,20,.48);-webkit-backdrop-filter:blur(10px) saturate(1.2);backdrop-filter:blur(10px) saturate(1.2);
+ cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;color:#eef2f6;
+ font-size:9px;font-weight:700;letter-spacing:.05em;font-family:ui-monospace,Menlo,Consolas,monospace;
+ box-shadow:0 6px 18px rgba(0,0,0,.35);-webkit-tap-highlight-color:transparent}
+#kbKeyBtn:hover{border-color:rgba(255,255,255,.6);background:rgba(23,32,44,.55)}
+#kbKeyBtn[aria-pressed="true"]{background:rgba(46,160,90,.5);border-color:rgba(126,226,168,.7);color:#dffbea}
 #glowKeyBtn .gk-dots i{width:7px;height:7px;border-radius:50%;display:block;box-shadow:0 0 6px currentColor}
 /* imagery credit for the zoom-detail skin: rides the globe
    pane's lower-left corner, shown only while detail tiles
@@ -3099,7 +3110,7 @@ body.eg-live #earthFallback{opacity:0;visibility:hidden}
  <button type="button" id="tglNv" class="sm" aria-pressed="false" aria-label="Toggle night-vision mode">NV</button>
  <button type="button" id="tglLayers" class="sm" aria-pressed="false" aria-expanded="false" aria-controls="layerPanel" aria-label="Toggle God's Eye data layers panel">LAYERS</button>
  <button type="button" id="vcBtn" aria-pressed="false" aria-label="Voice command the globe — say: fly to a place, show traffic, turn on a layer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button>
- <button type="button" id="tglKeys" class="sm" aria-pressed="false" aria-label="Toggle keyboard drive — arrow keys move the globe, plus and minus zoom, K toggles">KEYS</button>
+ <button type="button" id="tglKeys" class="sm kbTgl" aria-pressed="false" aria-label="Toggle keyboard drive — arrow keys move the globe, plus and minus zoom, K toggles">KEYS</button>
 </div>
 <div id="vcStatus" role="status" hidden></div>
 <div id="kbHint" role="status" hidden>Keyboard drive on — hold &larr; &rarr; &uarr; &darr; to pull the planet &middot; + / &minus; zoom &middot; hold Shift for speed &middot; K or Esc to stop</div>
@@ -3412,6 +3423,7 @@ body.eg-live #earthFallback{opacity:0;visibility:hidden}
      each glow color to its category and filters the planet to it.
      The planet itself stays text-free. -->
 <button id="glowKeyBtn" type="button" aria-label="Layers — what each color means, and more layers" aria-expanded="false" aria-controls="glowKey"><span class="gk-dots" aria-hidden="true"><i style="background:#ff4040;color:#ff4040"></i><i style="background:#ff7a45;color:#ff7a45"></i><i style="background:#2ee6a8;color:#2ee6a8"></i><i style="background:#ff4fa3;color:#ff4fa3"></i></span></button>
+<button id="kbKeyBtn" class="kbTgl" type="button" aria-pressed="false" aria-label="Keyboard drive — hold arrow keys to move the globe, plus and minus zoom">KEYS</button>
 <div id="glowKey" hidden role="dialog" aria-label="Layers">
  <div class="gk-head" id="gkHead">Layers</div>
  <button type="button" class="gk-all" id="gkAll" hidden>Show everything</button>
@@ -14244,14 +14256,14 @@ var EarthGlobe=(function(){
     (and the stream's sun-lock) yield exactly as they do to a
     drag, and resume when the keys are let go. ----- */
  var kbOn=false,kbHeld={};
- var kbBtn=document.getElementById("tglKeys"),kbHint=document.getElementById("kbHint");
+ var kbBtns=document.querySelectorAll(".kbTgl"),kbHint=document.getElementById("kbHint");
  function kbSet(on){
   kbOn=on;kbHeld={};
   if(on){tracked=null;zoomGoal=null;lastInteract=performance.now();}
-  if(kbBtn)kbBtn.setAttribute("aria-pressed",on?"true":"false");
+  kbBtns.forEach(function(b){b.setAttribute("aria-pressed",on?"true":"false");});
   if(kbHint)kbHint.hidden=!on;
  }
- if(kbBtn)kbBtn.addEventListener("click",function(){kbSet(!kbOn);});
+ kbBtns.forEach(function(b){b.addEventListener("click",function(){kbSet(!kbOn);});});
  function kbTyping(e){
   var t=e.target;
   return !!(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable));
