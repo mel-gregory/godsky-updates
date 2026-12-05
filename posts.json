@@ -2,13 +2,6 @@
  {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
-  "timestamp": "2026-10-24 22:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-10-24 22:16 UTC\nUSGS:\n\u2022 M5.9 \u2014 196 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.94\u00b0S, 165.65\u00b0E\n\u2022 M5.8 \u2014 Bouvet Island region \ud83d\udccd 54.03\u00b0S, 7.01\u00b0E\n\u2022 M5.8 \u2014 182 km NW of Port-Olry, Vanuatu \ud83d\udccd 14.08\u00b0S, 165.70\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-23 (location-specific, \ud83d\udccd 13.94\u00b0S, 165.65\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @WABE @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261024-2216.png"
- },
- {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
   "timestamp": "2026-10-25 02:16 UTC",
   "text": "EARTHQUAKES \u2014 2026-10-25 02:16 UTC\nUSGS:\n\u2022 M5.9 \u2014 196 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.94\u00b0S, 165.65\u00b0E\n\u2022 M5.8 \u2014 Bouvet Island region \ud83d\udccd 54.03\u00b0S, 7.01\u00b0E\n\u2022 M5.8 \u2014 182 km NW of Port-Olry, Vanuatu \ud83d\udccd 14.08\u00b0S, 165.70\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-24 (location-specific, \ud83d\udccd 13.94\u00b0S, 165.65\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @WABE @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261025-0216.png"
@@ -1459,5 +1452,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-05 02:16 UTC\nUSGS:\n\u2022 M6.4 \u2014 Fiji region \ud83d\udccd 21.93\u00b0S, 179.59\u00b0W\n\u2022 M5.3 \u2014 113 km WNW of Lata, Solomon Islands \ud83d\udccd 10.52\u00b0S, 164.78\u00b0E\n\u2022 M5.1 \u2014 west of Macquarie Island \ud83d\udccd 54.21\u00b0S, 144.01\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-04 (location-specific, \ud83d\udccd 21.93\u00b0S, 179.59\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @abc15 @KUT @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261205-0216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261205-0216.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-05 06:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-05 06:16 UTC\nUSGS:\n\u2022 M6.4 \u2014 Fiji region \ud83d\udccd 21.83\u00b0S, 179.64\u00b0W\n\u2022 M6.1 \u2014 southern East Pacific Rise \ud83d\udccd 56.13\u00b0S, 124.28\u00b0W\n\u2022 M5.3 \u2014 113 km WNW of Lata, Solomon Islands \ud83d\udccd 10.52\u00b0S, 164.78\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-04 (location-specific, \ud83d\udccd 21.83\u00b0S, 179.64\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KXAN @KUT @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261205-0616.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261205-0616.mp4"
  }
 ]
