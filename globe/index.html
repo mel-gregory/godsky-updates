@@ -12649,6 +12649,12 @@ var EarthGlobe=(function(){
     they grab or zoom it — the planet turns gently on its own,
     never against the hand */
  var idleF=0;
+ /* card hold: while an info card is open on the globe, every
+    automatic motion is overridden — no idle spin, no stream
+    sun-lock drift, no fling inertia — and the tracked follow
+    keeps the view resting on the card's place until the card
+    closes. Set from outside via EarthGlobe.setCardHold. */
+ var cardHold=false;
  /* Stream mode: add ?stream=1 (or #stream) to the capture URL. The
     planet then follows the real subsolar point instead of drifting,
     so the hemisphere in daylight stays centered for a continuous
@@ -14029,7 +14035,7 @@ var EarthGlobe=(function(){
    /* Let a deliberate drag hold briefly, then return by the short
       route to the moving subsolar point. Updating from UTC makes the
       daylight lock independent of the capture computer's timezone. */
-   if(!dragging&&(now-lastInteract)>2500){
+   if(!cardHold&&!dragging&&(now-lastInteract)>2500){
     tracked=null;zoomGoal=null;vel=0;velY=0;
     var sunFace=subsolarPoint(new Date());
     var sunDelta=sunFace.lon-rotDeg;
@@ -14038,6 +14044,7 @@ var EarthGlobe=(function(){
     tiltDeg+=(sunFace.lat-tiltDeg)*Math.min(1,dt*1.4);
    }
   }
+  if(cardHold){vel=0;velY=0;}
   if(!dragging&&Math.abs(vel)>0.02){rotDeg+=vel*dt;vel*=Math.exp(-2.2*dt);}else if(!dragging)vel=0;
   if(!dragging&&Math.abs(velY)>0.02){tiltDeg=clampT(tiltDeg+velY*dt);velY*=Math.exp(-2.2*dt);}else if(!dragging)velY=0;
   if(kbOn&&!reduced){
@@ -14050,6 +14057,7 @@ var EarthGlobe=(function(){
    if(kbHeld.Minus||kbHeld.NumpadSubtract){userZoom=clampZ(userZoom*Math.exp(-0.85*dt));zoomGoal=null;kbAny=true;}
    if(kbAny)lastInteract=now;
   }
+  if(cardHold)rate=0;
   rotDeg+=rate*dt;
   if(spinGroup)spinGroup.rotation.y=THREE.MathUtils.degToRad(-90-rotDeg);
   if(tiltGroup)tiltGroup.rotation.x=THREE.MathUtils.degToRad(tiltDeg);
@@ -14753,6 +14761,7 @@ var EarthGlobe=(function(){
   nearestLand:function(lat,lon){return nearestLand(lat,lon);},
   shellAt:function(lat,lon){return shellAt(lat,lon);},
   setPickHandler:function(fn){pickCb=fn;},
+  setCardHold:function(on){cardHold=!!on;if(cardHold){vel=0;velY=0;}},
   setTapHandler:function(fn){tapCb=fn;},
   pinAt:function(lat,lon){dropPin(lat,lon);},
   trackSat:function(s){
@@ -22032,6 +22041,28 @@ window.NasaView={
   setTimeout(function(){load(attempt+1);},15000);
  }
  load(0);
+})();
+</script>
+<script type="text/plain" data-gsk>
+/* ===== card hold: an open info card stills the planet =====
+   While any info card is open over the globe — a tapped marker's
+   popover, the place panel, the expanded trending chip, or one
+   of the full feed panels — the globe holds its view on the
+   card's place: no auto-rotation, no sun-lock drift, no fling
+   inertia. The hold releases the moment the card closes. */
+(function(){
+ "use strict";
+ function el(id){return document.getElementById(id);}
+ function anyCardOpen(){
+  var ids=["markPop","nasaPanel","issPanel","moonPanel","svPanel","epicPanel"],i,n;
+  for(i=0;i<ids.length;i++){n=el(ids[i]);if(n&&!n.hidden)return true;}
+  var p=el("earthPanel");if(p&&p.classList.contains("show"))return true;
+  var tb=el("trendBody");if(tb&&!tb.hidden)return true;
+  return false;
+ }
+ setInterval(function(){
+  try{if(window.EarthGlobe&&EarthGlobe.setCardHold)EarthGlobe.setCardHold(anyCardOpen());}catch(e){}
+ },300);
 })();
 </script>
 </body>
