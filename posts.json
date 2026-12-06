@@ -2,13 +2,6 @@
  {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
-  "timestamp": "2026-10-26 22:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-10-26 22:16 UTC\nUSGS:\n\u2022 M5.5 \u2014 283 km E of Levuka, Fiji \ud83d\udccd 18.28\u00b0S, 178.01\u00b0W\n\u2022 M5.2 \u2014 205 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.86\u00b0S, 165.60\u00b0E\n\u2022 M5.0 \u2014 218 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.94\u00b0S, 165.39\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-25 (location-specific, \ud83d\udccd 18.28\u00b0S, 178.01\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @abc15 @KUT @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261026-2216.png"
- },
- {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
   "timestamp": "2026-10-27 02:16 UTC",
   "text": "EARTHQUAKES \u2014 2026-10-27 02:16 UTC\nUSGS:\n\u2022 M5.5 \u2014 283 km E of Levuka, Fiji \ud83d\udccd 18.28\u00b0S, 178.01\u00b0W\n\u2022 M5.2 \u2014 205 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.86\u00b0S, 165.60\u00b0E\n\u2022 M5.0 \u2014 218 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.94\u00b0S, 165.39\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-26 (location-specific, \ud83d\udccd 18.28\u00b0S, 178.01\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @9NEWS @KUT @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261027-0216.png"
@@ -1469,5 +1462,13 @@
   "timestamp": "2026-12-06 18:21 UTC",
   "text": "AI INCIDENTS \u2014 December 6, 2026 \u00b7 The Incident Register, day 35\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
   "image": null
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-06 22:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-06 22:16 UTC\nUSGS:\n\u2022 M5.6 \u2014 D'Entrecasteaux Islands region \ud83d\udccd 9.89\u00b0S, 154.18\u00b0E\n\u2022 M5.6 \u2014 108 km NNE of Bangkalan, Indonesia \ud83d\udccd 6.13\u00b0S, 113.08\u00b0E\n\u2022 M5.3 \u2014 71 km NW of Baa, Indonesia \ud83d\udccd 10.25\u00b0S, 122.61\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-05 (location-specific, \ud83d\udccd 9.89\u00b0S, 154.18\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261206-2216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261206-2216.mp4"
  }
 ]
