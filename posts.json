@@ -1,12 +1,5 @@
 [
  {
-  "layer": "RESPONDERS",
-  "layerKey": "responders",
-  "timestamp": "2026-10-27 18:16 UTC",
-  "text": "FIRST RESPONDERS \u2014 2026-10-27 18:16 UTC\nLive FEMA declarations:\n\u2022 Flood \u2014 NM (2026-10-26)\n\u2022 Other \u2014 GU (2026-10-17)\n\u2022 Fire \u2014 CA (2026-10-16)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-26 (location-specific, \ud83d\udccd 34.80\u00b0N, 106.20\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@KXAN @KUT @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261027-1816.png"
- },
- {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
   "timestamp": "2026-10-27 22:16 UTC",
@@ -1474,5 +1467,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-07 10:16 UTC\nUSGS:\n\u2022 M5.6 \u2014 D'Entrecasteaux Islands region \ud83d\udccd 9.89\u00b0S, 154.18\u00b0E\n\u2022 M5.2 \u2014 57 km NW of Baa, Indonesia \ud83d\udccd 10.33\u00b0S, 122.71\u00b0E\n\u2022 M5.2 \u2014 249 km ESE of Tadine, New Caledonia \ud83d\udccd 22.02\u00b0S, 170.24\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-06 (location-specific, \ud83d\udccd 9.89\u00b0S, 154.18\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261207-1016.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261207-1016.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-07 14:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-07 14:16 UTC\nUSGS:\n\u2022 M5.2 \u2014 57 km NW of Baa, Indonesia \ud83d\udccd 10.33\u00b0S, 122.71\u00b0E\n\u2022 M5.0 \u2014 133 km ENE of Diego de Almagro, Chile \ud83d\udccd 25.86\u00b0S, 68.85\u00b0W\n\u2022 M5.0 \u2014 6 km WNW of Santa Ana Huista, Guatemala \ud83d\udccd 15.70\u00b0N, 91.88\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-06 (location-specific, \ud83d\udccd 10.33\u00b0S, 122.71\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261207-1416.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261207-1416.mp4"
  }
 ]
