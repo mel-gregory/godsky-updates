@@ -1,12 +1,5 @@
 [
  {
-  "layer": "STORMS",
-  "layerKey": "storms",
-  "timestamp": "2026-10-28 06:16 UTC",
-  "text": "STORMS \u2014 2026-10-28 06:16 UTC\nNOAA NHC:\n\u2022 Vance (TS, 35 kt) \u2014 17.3\u00b0N, 108.4\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-27 (location-specific, \ud83d\udccd 17.30, -108.40).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@NOAA @weatherchannel @9NEWS @KUT @TeamRubicon",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-storms-20261028-0616.png"
- },
- {
   "layer": "OUTBREAKS",
   "layerKey": "outbreaks",
   "timestamp": "2026-10-28 10:16 UTC",
@@ -1476,5 +1469,13 @@
   "timestamp": "2026-12-07 18:21 UTC",
   "text": "AI INCIDENTS \u2014 December 7, 2026 \u00b7 The Incident Register, day 36\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
   "image": null
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-07 22:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-07 22:16 UTC\nUSGS:\n\u2022 M5.0 \u2014 133 km ENE of Diego de Almagro, Chile \ud83d\udccd 25.86\u00b0S, 68.85\u00b0W\n\u2022 M5.0 \u2014 6 km WNW of Santa Ana Huista, Guatemala \ud83d\udccd 15.70\u00b0N, 91.88\u00b0W\n\u2022 M4.9 \u2014 180 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.98\u00b0S, 165.80\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-06 (location-specific, \ud83d\udccd 25.86\u00b0S, 68.85\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261207-2216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261207-2216.mp4"
  }
 ]
