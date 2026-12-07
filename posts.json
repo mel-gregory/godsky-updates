@@ -1,12 +1,5 @@
 [
  {
-  "layer": "STORMS",
-  "layerKey": "storms",
-  "timestamp": "2026-10-27 06:16 UTC",
-  "text": "STORMS \u2014 2026-10-27 06:16 UTC\nNOAA NHC:\n\u2022 Vance (TS, 45 kt) \u2014 15.5\u00b0N, 106.3\u00b0W\n\u2022 Olana (PTC, 25 kt) \u2014 13.0\u00b0N, 175.9\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-26 (location-specific, \ud83d\udccd 15.50, -106.30).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@NOAA @weatherchannel @abc15 @KUT @TeamRubicon",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-storms-20261027-0616.png"
- },
- {
   "layer": "OUTBREAKS",
   "layerKey": "outbreaks",
   "timestamp": "2026-10-27 10:16 UTC",
@@ -1471,5 +1464,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-06 22:52 UTC\nUSGS:\n\u2022 M5.6 \u2014 D'Entrecasteaux Islands region \ud83d\udccd 9.89\u00b0S, 154.18\u00b0E\n\u2022 M5.6 \u2014 108 km NNE of Bangkalan, Indonesia \ud83d\udccd 6.13\u00b0S, 113.08\u00b0E\n\u2022 M5.3 \u2014 71 km NW of Baa, Indonesia \ud83d\udccd 10.25\u00b0S, 122.61\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-05 (location-specific, \ud83d\udccd 9.89\u00b0S, 154.18\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261206-2252.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261206-2253.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-07 02:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-07 02:16 UTC\nUSGS:\n\u2022 M5.6 \u2014 D'Entrecasteaux Islands region \ud83d\udccd 9.89\u00b0S, 154.18\u00b0E\n\u2022 M5.6 \u2014 108 km NNE of Bangkalan, Indonesia \ud83d\udccd 6.13\u00b0S, 113.08\u00b0E\n\u2022 M5.2 \u2014 57 km NW of Baa, Indonesia \ud83d\udccd 10.33\u00b0S, 122.71\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-06 (location-specific, \ud83d\udccd 9.89\u00b0S, 154.18\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WSBTV @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261207-0216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261207-0216.mp4"
  }
 ]
