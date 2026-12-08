@@ -1,12 +1,5 @@
 [
  {
-  "layer": "OUTBREAKS",
-  "layerKey": "outbreaks",
-  "timestamp": "2026-10-28 10:16 UTC",
-  "text": "OUTBREAKS \u2014 2026-10-28 10:16 UTC\nLive outbreak monitoring:\n\u2022 US measles outbreak \u2014 4,080 cases in 2026, highest since 1991\n  NY statewide disaster emergency (Oct 5); PA 1,004+ cases, 5 deaths reported; 42 outbreaks, 47 jurisdictions (2026-10-09)\nSource: CDC\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-27 (location-specific, \ud83d\udccd 41.00\u00b0N, 77.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@CDC @WHO @10TV @WBEZ @DirectRelief",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-outbreaks-20261028-1016.png"
- },
- {
   "layer": "STORMS",
   "layerKey": "storms",
   "timestamp": "2026-10-28 14:16 UTC",
@@ -1477,5 +1470,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-07 22:16 UTC\nUSGS:\n\u2022 M5.0 \u2014 133 km ENE of Diego de Almagro, Chile \ud83d\udccd 25.86\u00b0S, 68.85\u00b0W\n\u2022 M5.0 \u2014 6 km WNW of Santa Ana Huista, Guatemala \ud83d\udccd 15.70\u00b0N, 91.88\u00b0W\n\u2022 M4.9 \u2014 180 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.98\u00b0S, 165.80\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-06 (location-specific, \ud83d\udccd 25.86\u00b0S, 68.85\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261207-2216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261207-2216.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-08 06:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-08 06:16 UTC\nUSGS:\n\u2022 M5.0 \u2014 120 km SSW of Kokopo, Papua New Guinea \ud83d\udccd 5.30\u00b0S, 151.74\u00b0E\n\u2022 M5.0 \u2014 180 km SE of Hihifo, Tonga \ud83d\udccd 17.15\u00b0S, 172.64\u00b0W\n\u2022 M5.0 \u2014 18 km NNE of Labuan Lombok, Indonesia \ud83d\udccd 8.34\u00b0S, 116.72\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-07 (location-specific, \ud83d\udccd 5.30\u00b0S, 151.74\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WSBTV @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261208-0616.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261208-0616.mp4"
  }
 ]
