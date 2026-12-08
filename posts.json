@@ -1,12 +1,5 @@
 [
  {
-  "layer": "STORMS",
-  "layerKey": "storms",
-  "timestamp": "2026-10-28 14:16 UTC",
-  "text": "STORMS \u2014 2026-10-28 14:16 UTC\nNOAA NHC:\n\u2022 Vance (TS, 35 kt) \u2014 18.6\u00b0N, 108.6\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-27 (location-specific, \ud83d\udccd 18.60, -108.60).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@NOAA @weatherchannel @AKNews @AKPM @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-storms-20261028-1416.png"
- },
- {
   "layer": "RESPONDERS",
   "layerKey": "responders",
   "timestamp": "2026-10-28 18:16 UTC",
@@ -1478,5 +1471,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-08 06:16 UTC\nUSGS:\n\u2022 M5.0 \u2014 120 km SSW of Kokopo, Papua New Guinea \ud83d\udccd 5.30\u00b0S, 151.74\u00b0E\n\u2022 M5.0 \u2014 180 km SE of Hihifo, Tonga \ud83d\udccd 17.15\u00b0S, 172.64\u00b0W\n\u2022 M5.0 \u2014 18 km NNE of Labuan Lombok, Indonesia \ud83d\udccd 8.34\u00b0S, 116.72\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-07 (location-specific, \ud83d\udccd 5.30\u00b0S, 151.74\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WSBTV @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261208-0616.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261208-0616.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-08 10:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-08 10:16 UTC\nUSGS:\n\u2022 M5.0 \u2014 120 km SSW of Kokopo, Papua New Guinea \ud83d\udccd 5.30\u00b0S, 151.74\u00b0E\n\u2022 M5.0 \u2014 180 km SE of Hihifo, Tonga \ud83d\udccd 17.15\u00b0S, 172.64\u00b0W\n\u2022 M5.0 \u2014 18 km NNE of Labuan Lombok, Indonesia \ud83d\udccd 8.34\u00b0S, 116.72\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-07 (location-specific, \ud83d\udccd 5.30\u00b0S, 151.74\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261208-1016.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261208-1016.mp4"
  }
 ]
