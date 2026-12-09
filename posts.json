@@ -1,12 +1,5 @@
 [
  {
-  "layer": "RESPONDERS",
-  "layerKey": "responders",
-  "timestamp": "2026-10-29 18:16 UTC",
-  "text": "FIRST RESPONDERS \u2014 2026-10-29 18:16 UTC\nLive FEMA declarations:\n\u2022 Tropical Storm \u2014 FL (2026-10-27)\n\u2022 Flood \u2014 NM (2026-10-26)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-28 (location-specific, \ud83d\udccd 27.80\u00b0N, 81.70\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@KHOU @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261029-1816.png"
- },
- {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
   "timestamp": "2026-10-29 22:16 UTC",
@@ -1484,5 +1477,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-09 06:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 270 km SE of Attu Station, Alaska \ud83d\udccd 51.48\u00b0N, 176.45\u00b0E\n\u2022 M4.7 \u2014 Carlsberg Ridge \ud83d\udccd 2.71\u00b0S, 68.66\u00b0E\n\u2022 M4.6 \u2014 42 km NNW of G\u00fciria, Venezuela \ud83d\udccd 10.95\u00b0N, 62.37\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-08 (location-specific, \ud83d\udccd 51.48\u00b0N, 176.45\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @HawaiiNewsNow @HPR @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261209-0616.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261209-0616.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-09 06:53 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-09 06:53 UTC\nUSGS:\n\u2022 M5.4 \u2014 270 km SE of Attu Station, Alaska \ud83d\udccd 51.48\u00b0N, 176.45\u00b0E\n\u2022 M4.7 \u2014 Carlsberg Ridge \ud83d\udccd 2.71\u00b0S, 68.66\u00b0E\n\u2022 M4.6 \u2014 42 km NNW of G\u00fciria, Venezuela \ud83d\udccd 10.95\u00b0N, 62.37\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-08 (location-specific, \ud83d\udccd 51.48\u00b0N, 176.45\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @HawaiiNewsNow @HPR @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261209-0653.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261209-0653.mp4"
  }
 ]
