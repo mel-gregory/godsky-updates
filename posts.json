@@ -1,12 +1,5 @@
 [
  {
-  "layer": "STORMS",
-  "layerKey": "storms",
-  "timestamp": "2026-10-30 06:16 UTC",
-  "text": "STORMS \u2014 2026-10-30 06:16 UTC\nNOAA NHC:\n\u2022 Vance (PTC, 25 kt) \u2014 20.7\u00b0N, 107.7\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-29 (location-specific, \ud83d\udccd 20.70, -107.70).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@NOAA @weatherchannel @AKNews @AKPM @TeamRubicon",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-storms-20261030-0616.png"
- },
- {
   "layer": "OUTBREAKS",
   "layerKey": "outbreaks",
   "timestamp": "2026-10-30 10:16 UTC",
@@ -1487,5 +1480,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-09 10:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 270 km SE of Attu Station, Alaska \ud83d\udccd 51.48\u00b0N, 176.45\u00b0E\n\u2022 M5.1 \u2014 25 km SSW of Lae, Papua New Guinea \ud83d\udccd 6.93\u00b0S, 146.90\u00b0E\n\u2022 M4.7 \u2014 Carlsberg Ridge \ud83d\udccd 2.71\u00b0S, 68.66\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-08 (location-specific, \ud83d\udccd 51.48\u00b0N, 176.45\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @HawaiiNewsNow @HPR @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261209-1016.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261209-1016.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-09 14:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-09 14:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 270 km SE of Attu Station, Alaska \ud83d\udccd 51.48\u00b0N, 176.45\u00b0E\n\u2022 M5.3 \u2014 268 km SSE of Tabiauan, Philippines \ud83d\udccd 3.82\u00b0N, 122.91\u00b0E\n\u2022 M5.1 \u2014 25 km SSW of Lae, Papua New Guinea \ud83d\udccd 6.93\u00b0S, 146.90\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-08 (location-specific, \ud83d\udccd 51.48\u00b0N, 176.45\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @HawaiiNewsNow @HPR @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261209-1416.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261209-1416.mp4"
  }
 ]
