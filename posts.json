@@ -1,12 +1,5 @@
 [
  {
-  "layer": "OUTBREAKS",
-  "layerKey": "outbreaks",
-  "timestamp": "2026-10-31 14:16 UTC",
-  "text": "OUTBREAKS \u2014 2026-10-31 14:16 UTC\nLive outbreak monitoring:\n\u2022 US measles outbreak \u2014 4,080 cases in 2026, highest since 1991\n  NY statewide disaster emergency (Oct 5); PA 1,004+ cases, 5 deaths reported; 42 outbreaks, 47 jurisdictions (2026-10-09)\nSource: CDC\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-30 (location-specific, \ud83d\udccd 41.00\u00b0N, 77.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@CDC @WHO @KARE11 @WBEZ @DirectRelief",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-outbreaks-20261031-1416.png"
- },
- {
   "layer": "RESPONDERS",
   "layerKey": "responders",
   "timestamp": "2026-10-31 18:16 UTC",
@@ -1494,5 +1487,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-10 14:16 UTC\nUSGS:\n\u2022 M5.9 \u2014 western Indian-Antarctic Ridge \ud83d\udccd 48.88\u00b0S, 123.71\u00b0E\n\u2022 M5.1 \u2014 121 km WNW of Hihifo, Tonga \ud83d\udccd 15.49\u00b0S, 174.83\u00b0W\n\u2022 M5.1 \u2014 30 km S of Kimbe, Papua New Guinea \ud83d\udccd 5.83\u00b0S, 150.09\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-09 (location-specific, \ud83d\udccd 48.88\u00b0S, 123.71\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WSBTV @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261210-1416.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261210-1416.mp4"
+ },
+ {
+  "layer": "RESPONDERS",
+  "layerKey": "responders",
+  "timestamp": "2026-12-10 18:16 UTC",
+  "text": "FIRST RESPONDERS \u2014 2026-12-10 18:16 UTC\nLive FEMA declarations:\n\u2022 Coastal Storm \u2014 NJ (2026-12-02)\n\u2022 Hurricane \u2014 AL (2026-12-01)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-09 (location-specific, \ud83d\udccd 40.30\u00b0N, 74.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@KARE11 @MPR @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261210-1816.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-responders-20261210-1816.mp4"
  }
 ]
