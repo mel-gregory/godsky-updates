@@ -2,13 +2,6 @@
  {
   "layer": "OUTBREAKS",
   "layerKey": "outbreaks",
-  "timestamp": "2026-11-01 06:16 UTC",
-  "text": "OUTBREAKS \u2014 2026-11-01 06:16 UTC\nLive outbreak monitoring:\n\u2022 US measles outbreak \u2014 4,080 cases in 2026, highest since 1991\n  NY statewide disaster emergency (Oct 5); PA 1,004+ cases, 5 deaths reported; 42 outbreaks, 47 jurisdictions (2026-10-09)\nSource: CDC\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-31 (location-specific, \ud83d\udccd 41.00\u00b0N, 77.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@CDC @WHO @10TV @WBEZ @DirectRelief",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-outbreaks-20261101-0616.png"
- },
- {
-  "layer": "OUTBREAKS",
-  "layerKey": "outbreaks",
   "timestamp": "2026-11-01 10:16 UTC",
   "text": "OUTBREAKS \u2014 2026-11-01 10:16 UTC\nLive outbreak monitoring:\n\u2022 US measles outbreak \u2014 4,080 cases in 2026, highest since 1991\n  NY statewide disaster emergency (Oct 5); PA 1,004+ cases, 5 deaths reported; 42 outbreaks, 47 jurisdictions (2026-10-09)\nSource: CDC\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-31 (location-specific, \ud83d\udccd 41.00\u00b0N, 77.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@CDC @WHO @KARE11 @WBEZ @DirectRelief",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-outbreaks-20261101-1016.png"
@@ -1497,5 +1490,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-11 02:16 UTC\nUSGS:\n\u2022 M5.1 \u2014 Pulau Pulau Tanimbar, Indonesia \ud83d\udccd 7.96\u00b0S, 130.29\u00b0E\n\u2022 M4.9 \u2014 110 km E of Gualaquiza, Ecuador \ud83d\udccd 3.37\u00b0S, 77.59\u00b0W\n\u2022 M4.9 \u2014 269 km ESE of Attu Station, Alaska \ud83d\udccd 51.57\u00b0N, 176.53\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-10 (location-specific, \ud83d\udccd 7.96\u00b0S, 130.29\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WSBTV @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261211-0216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261211-0216.mp4"
+ },
+ {
+  "layer": "RESPONDERS",
+  "layerKey": "responders",
+  "timestamp": "2026-12-11 18:16 UTC",
+  "text": "FIRST RESPONDERS \u2014 2026-12-11 18:16 UTC\nLive FEMA declarations:\n\u2022 Coastal Storm \u2014 NJ (2026-12-02)\n\u2022 Hurricane \u2014 AL (2026-12-01)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-10 (location-specific, \ud83d\udccd 40.30\u00b0N, 74.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@WGN @MPR @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261211-1816.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-responders-20261211-1816.mp4"
  }
 ]
