@@ -2,13 +2,6 @@
  {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
-  "timestamp": "2026-11-01 22:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-11-01 22:16 UTC\nUSGS:\n\u2022 M6.0 \u2014 165 km NW of Port-Olry, Vanuatu \ud83d\udccd 14.17\u00b0S, 165.82\u00b0E\n\u2022 M5.4 \u2014 203 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.87\u00b0S, 165.62\u00b0E\n\u2022 M5.2 \u2014 200 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.87\u00b0S, 165.65\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-31 (location-specific, \ud83d\udccd 14.17\u00b0S, 165.82\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261101-2216.png"
- },
- {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
   "timestamp": "2026-11-02 02:16 UTC",
   "text": "EARTHQUAKES \u2014 2026-11-02 02:16 UTC\nUSGS:\n\u2022 M6.0 \u2014 165 km NW of Port-Olry, Vanuatu \ud83d\udccd 14.17\u00b0S, 165.82\u00b0E\n\u2022 M5.4 \u2014 203 km NW of Port-Olry, Vanuatu \ud83d\udccd 13.87\u00b0S, 165.62\u00b0E\n\u2022 M5.1 \u2014 Kermadec Islands region \ud83d\udccd 31.22\u00b0S, 177.72\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-01 (location-specific, \ud83d\udccd 14.17\u00b0S, 165.82\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WSBTV @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261102-0216.png"
@@ -1500,5 +1493,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-12 06:52 UTC\nUSGS:\n\u2022 M5.1 \u2014 238 km W of Adak, Alaska \ud83d\udccd 51.63\u00b0N, 179.94\u00b0E\n\u2022 M5.0 \u2014 178 km NW of Tobelo, Indonesia \ud83d\udccd 2.74\u00b0N, 126.76\u00b0E\n\u2022 M5.0 \u2014 104 km E of Tomioka, Japan \ud83d\udccd 37.24\u00b0N, 142.19\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-11 (location-specific, \ud83d\udccd 51.63\u00b0N, 179.94\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @HawaiiNewsNow @HPR @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261212-0653.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261212-0653.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-12 10:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-12 10:16 UTC\nUSGS:\n\u2022 M5.1 \u2014 238 km W of Adak, Alaska \ud83d\udccd 51.63\u00b0N, 179.94\u00b0E\n\u2022 M5.0 \u2014 178 km NW of Tobelo, Indonesia \ud83d\udccd 2.74\u00b0N, 126.76\u00b0E\n\u2022 M5.0 \u2014 104 km E of Tomioka, Japan \ud83d\udccd 37.24\u00b0N, 142.19\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-11 (location-specific, \ud83d\udccd 51.63\u00b0N, 179.94\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261212-1016.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261212-1016.mp4"
  }
 ]
