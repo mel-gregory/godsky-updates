@@ -1,12 +1,5 @@
 [
  {
-  "layer": "RESPONDERS",
-  "layerKey": "responders",
-  "timestamp": "2026-11-01 18:16 UTC",
-  "text": "FIRST RESPONDERS \u2014 2026-11-01 18:16 UTC\nLive FEMA declarations:\n\u2022 Hurricane \u2014 FL (2026-10-27)\n\u2022 Flood \u2014 NM (2026-10-26)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-10-31 (location-specific, \ud83d\udccd 27.80\u00b0N, 81.70\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@WSBTV @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261101-1816.png"
- },
- {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
   "timestamp": "2026-11-01 22:16 UTC",
@@ -1499,5 +1492,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-12 06:16 UTC\nUSGS:\n\u2022 M5.1 \u2014 238 km W of Adak, Alaska \ud83d\udccd 51.63\u00b0N, 179.94\u00b0E\n\u2022 M5.0 \u2014 178 km NW of Tobelo, Indonesia \ud83d\udccd 2.74\u00b0N, 126.76\u00b0E\n\u2022 M5.0 \u2014 104 km E of Tomioka, Japan \ud83d\udccd 37.24\u00b0N, 142.19\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-11 (location-specific, \ud83d\udccd 51.63\u00b0N, 179.94\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @HawaiiNewsNow @HPR @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261212-0616.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261212-0616.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-12 06:53 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-12 06:52 UTC\nUSGS:\n\u2022 M5.1 \u2014 238 km W of Adak, Alaska \ud83d\udccd 51.63\u00b0N, 179.94\u00b0E\n\u2022 M5.0 \u2014 178 km NW of Tobelo, Indonesia \ud83d\udccd 2.74\u00b0N, 126.76\u00b0E\n\u2022 M5.0 \u2014 104 km E of Tomioka, Japan \ud83d\udccd 37.24\u00b0N, 142.19\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-11 (location-specific, \ud83d\udccd 51.63\u00b0N, 179.94\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @HawaiiNewsNow @HPR @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261212-0653.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261212-0653.mp4"
  }
 ]
