@@ -1,12 +1,5 @@
 [
  {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
-  "timestamp": "2026-11-03 02:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-11-03 02:16 UTC\nUSGS:\n\u2022 M5.3 \u2014 81 km SSE of Palekastro, Greece \ud83d\udccd 34.48\u00b0N, 26.47\u00b0E\n\u2022 M5.1 \u2014 50 km WSW of Huarmey, Peru \ud83d\udccd 10.17\u00b0S, 78.60\u00b0W\n\u2022 M5.1 \u2014 19 km WNW of Tomohon, Indonesia \ud83d\udccd 1.39\u00b0N, 124.65\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-02 (location-specific, \ud83d\udccd 34.48\u00b0N, 26.47\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261103-0216.png"
- },
- {
   "layer": "OUTBREAKS",
   "layerKey": "outbreaks",
   "timestamp": "2026-11-03 06:16 UTC",
@@ -1507,5 +1500,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-13 10:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 199 km NW of Tobelo, Indonesia \ud83d\udccd 2.80\u00b0N, 126.57\u00b0E\n\u2022 M5.3 \u2014 south of the Fiji Islands \ud83d\udccd 25.31\u00b0S, 179.79\u00b0E\n\u2022 M5.2 \u2014 129 km ENE of Moc\u00edmboa, Mozambique \ud83d\udccd 10.85\u00b0S, 41.44\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-12 (location-specific, \ud83d\udccd 2.80\u00b0N, 126.57\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261213-1016.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261213-1016.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-13 14:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-13 14:16 UTC\nUSGS:\n\u2022 M5.3 \u2014 south of the Fiji Islands \ud83d\udccd 25.31\u00b0S, 179.79\u00b0E\n\u2022 M5.1 \u2014 15 km SW of Lata, Solomon Islands \ud83d\udccd 10.82\u00b0S, 165.69\u00b0E\n\u2022 M5.0 \u2014 212 km ESE of Yigo Village, Guam \ud83d\udccd 13.09\u00b0N, 146.79\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-12 (location-specific, \ud83d\udccd 25.31\u00b0S, 179.79\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261213-1416.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261213-1416.mp4"
  }
 ]
