@@ -1,12 +1,5 @@
 [
  {
-  "layer": "RESPONDERS",
-  "layerKey": "responders",
-  "timestamp": "2026-11-03 18:16 UTC",
-  "text": "FIRST RESPONDERS \u2014 2026-11-03 18:16 UTC\nLive FEMA declarations:\n\u2022 Hurricane \u2014 FL (2026-10-27)\n\u2022 Flood \u2014 NM (2026-10-26)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-02 (location-specific, \ud83d\udccd 27.80\u00b0N, 81.70\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@WESH @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261103-1816.png"
- },
- {
   "layer": "INCIDENTS",
   "layerKey": "incidents",
   "timestamp": "2026-11-03 18:21 UTC",
@@ -1510,5 +1503,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-13 22:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 72 km ENE of Dingxi, China \ud83d\udccd 35.91\u00b0N, 105.31\u00b0E\n\u2022 M5.4 \u2014 266 km ESE of Attu Station, Alaska \ud83d\udccd 51.74\u00b0N, 176.66\u00b0E\n\u2022 M5.1 \u2014 144 km ESE of Kimbe, Papua New Guinea \ud83d\udccd 6.19\u00b0S, 151.28\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-12 (location-specific, \ud83d\udccd 35.91\u00b0N, 105.31\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261213-2216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261213-2216.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-14 02:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-14 02:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 79 km ENE of Dingxi, China \ud83d\udccd 35.90\u00b0N, 105.41\u00b0E\n\u2022 M5.4 \u2014 266 km ESE of Attu Station, Alaska \ud83d\udccd 51.74\u00b0N, 176.66\u00b0E\n\u2022 M5.2 \u2014 5 km ESE of Santa Catarina Roatina, Mexico \ud83d\udccd 16.25\u00b0N, 96.47\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-13 (location-specific, \ud83d\udccd 35.90\u00b0N, 105.41\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261214-0216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261214-0216.mp4"
  }
 ]
