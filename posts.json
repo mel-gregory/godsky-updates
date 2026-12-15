@@ -2,13 +2,6 @@
  {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
-  "timestamp": "2026-11-04 22:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-11-04 22:16 UTC\nUSGS:\n\u2022 M5.0 \u2014 south of the Fiji Islands \ud83d\udccd 25.32\u00b0S, 179.81\u00b0E\n\u2022 M5.0 \u2014 207 km ESE of Sarangani, Philippines \ud83d\udccd 4.39\u00b0N, 127.03\u00b0E\n\u2022 M4.6 \u2014 Fiji region \ud83d\udccd 19.27\u00b0S, 177.51\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-03 (location-specific, \ud83d\udccd 25.32\u00b0S, 179.81\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WSBTV @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261104-2216.png"
- },
- {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
   "timestamp": "2026-11-05 02:16 UTC",
   "text": "EARTHQUAKES \u2014 2026-11-05 02:16 UTC\nUSGS:\n\u2022 M5.0 \u2014 207 km ESE of Sarangani, Philippines \ud83d\udccd 4.39\u00b0N, 127.03\u00b0E\n\u2022 M4.6 \u2014 south of the Fiji Islands \ud83d\udccd 25.23\u00b0S, 179.88\u00b0E\n\u2022 M4.5 \u2014 2 km W of Chinandega, Nicaragua \ud83d\udccd 12.63\u00b0N, 87.15\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-04 (location-specific, \ud83d\udccd 4.39\u00b0N, 127.03\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261105-0216.png"
@@ -1517,5 +1510,13 @@
   "text": "FIRST RESPONDERS \u2014 2026-12-15 18:53 UTC\nLive FEMA declarations:\n\u2022 Coastal Storm \u2014 NJ (2026-12-02)\n\u2022 Severe Storm \u2014 KS (2026-12-01)\n\u2022 Severe Storm \u2014 SD (2026-12-01)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-14 (location-specific, \ud83d\udccd 40.30\u00b0N, 74.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@KARE11 @MPR @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261215-1853.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-responders-20261215-1853.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-15 22:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-15 22:16 UTC\nUSGS:\n\u2022 M5.3 \u2014 24 km NW of Norsup, Vanuatu \ud83d\udccd 15.92\u00b0S, 167.22\u00b0E\n\u2022 M5.3 \u2014 52 km ENE of Ossora, Russia \ud83d\udccd 59.38\u00b0N, 163.95\u00b0E\n\u2022 M5.2 \u2014 South Sandwich Islands region \ud83d\udccd 60.21\u00b0S, 27.32\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-14 (location-specific, \ud83d\udccd 15.92\u00b0S, 167.22\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261215-2216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261215-2216.mp4"
  }
 ]
