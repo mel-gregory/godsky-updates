@@ -1,12 +1,5 @@
 [
  {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
-  "timestamp": "2026-11-05 02:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-11-05 02:16 UTC\nUSGS:\n\u2022 M5.0 \u2014 207 km ESE of Sarangani, Philippines \ud83d\udccd 4.39\u00b0N, 127.03\u00b0E\n\u2022 M4.6 \u2014 south of the Fiji Islands \ud83d\udccd 25.23\u00b0S, 179.88\u00b0E\n\u2022 M4.5 \u2014 2 km W of Chinandega, Nicaragua \ud83d\udccd 12.63\u00b0N, 87.15\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-04 (location-specific, \ud83d\udccd 4.39\u00b0N, 127.03\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261105-0216.png"
- },
- {
   "layer": "OUTBREAKS",
   "layerKey": "outbreaks",
   "timestamp": "2026-11-05 06:16 UTC",
@@ -1518,5 +1511,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-15 22:16 UTC\nUSGS:\n\u2022 M5.3 \u2014 24 km NW of Norsup, Vanuatu \ud83d\udccd 15.92\u00b0S, 167.22\u00b0E\n\u2022 M5.3 \u2014 52 km ENE of Ossora, Russia \ud83d\udccd 59.38\u00b0N, 163.95\u00b0E\n\u2022 M5.2 \u2014 South Sandwich Islands region \ud83d\udccd 60.21\u00b0S, 27.32\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-14 (location-specific, \ud83d\udccd 15.92\u00b0S, 167.22\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261215-2216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261215-2216.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-16 02:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-16 02:16 UTC\nUSGS:\n\u2022 M5.7 \u2014 Bonin Islands, Japan region \ud83d\udccd 27.44\u00b0N, 138.96\u00b0E\n\u2022 M5.3 \u2014 24 km NW of Norsup, Vanuatu \ud83d\udccd 15.92\u00b0S, 167.22\u00b0E\n\u2022 M5.3 \u2014 52 km ENE of Ossora, Russia \ud83d\udccd 59.38\u00b0N, 163.95\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-15 (location-specific, \ud83d\udccd 27.44\u00b0N, 138.96\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261216-0216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261216-0216.mp4"
  }
 ]
