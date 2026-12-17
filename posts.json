@@ -2,13 +2,6 @@
  {
   "layer": "OUTBREAKS",
   "layerKey": "outbreaks",
-  "timestamp": "2026-11-06 10:16 UTC",
-  "text": "OUTBREAKS \u2014 2026-11-06 10:16 UTC\nLive outbreak monitoring:\n\u2022 US measles outbreak \u2014 4,080 cases in 2026, highest since 1991\n  NY statewide disaster emergency (Oct 5); PA 1,004+ cases, 5 deaths reported; 42 outbreaks, 47 jurisdictions (2026-10-09)\nSource: CDC\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-05 (location-specific, \ud83d\udccd 41.00\u00b0N, 77.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@CDC @WHO @KARE11 @WBEZ @DirectRelief",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-outbreaks-20261106-1016.png"
- },
- {
-  "layer": "OUTBREAKS",
-  "layerKey": "outbreaks",
   "timestamp": "2026-11-06 14:16 UTC",
   "text": "OUTBREAKS \u2014 2026-11-06 14:16 UTC\nLive outbreak monitoring:\n\u2022 US measles outbreak \u2014 4,080 cases in 2026, highest since 1991\n  NY statewide disaster emergency (Oct 5); PA 1,004+ cases, 5 deaths reported; 42 outbreaks, 47 jurisdictions (2026-10-09)\nSource: CDC\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-05 (location-specific, \ud83d\udccd 41.00\u00b0N, 77.50\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@CDC @WHO @WGN @WBEZ @DirectRelief",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-outbreaks-20261106-1416.png"
@@ -1526,5 +1519,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-17 10:16 UTC\nUSGS:\n\u2022 M5.7 \u2014 Rat Islands, Aleutian Islands, Alaska \ud83d\udccd 52.35\u00b0N, 178.20\u00b0E\n\u2022 M5.2 \u2014 southeast of Easter Island \ud83d\udccd 35.98\u00b0S, 100.74\u00b0W\n\u2022 M5.0 \u2014 south of Africa \ud83d\udccd 52.73\u00b0S, 25.78\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-16 (location-specific, \ud83d\udccd 52.35\u00b0N, 178.20\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261217-1016.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261217-1016.mp4"
+ },
+ {
+  "layer": "AI_INCIDENT",
+  "layerKey": "ai_incident",
+  "timestamp": "2026-12-17 18:16 UTC",
+  "text": "AI INCIDENT \u2014 2026-12-17 18:16 UTC\nAI Incident Database reports:\n\u2022 Reported: California hikers using Gemini AI left stranded on Mt. Shasta\n  Three novice hikers were rescued from Mt. Shasta after getting stranded and injured.\n  \ud83d\udccd California (2026-12-14)\nSource: AI Incident Database\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-16 (location-specific, \ud83d\udccd 36.10\u00b0N, 119.70\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@KTLA @KPCC",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-ai_incident-20261217-1816.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-ai_incident-20261217-1816.mp4"
  }
 ]
