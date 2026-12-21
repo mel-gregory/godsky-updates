@@ -2,13 +2,6 @@
  {
   "layer": "INCIDENTS",
   "layerKey": "incidents",
-  "timestamp": "2026-11-08 18:21 UTC",
-  "text": "AI INCIDENTS \u2014 November 8, 2026 \u00b7 The Incident Register, day 7\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
-  "image": null
- },
- {
-  "layer": "INCIDENTS",
-  "layerKey": "incidents",
   "timestamp": "2026-11-08 18:22 UTC",
   "text": "AI INCIDENTS \u2014 November 8, 2026 \u00b7 The Incident Register, day 7\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
   "image": null
@@ -1536,6 +1529,13 @@
   "layerKey": "incidents",
   "timestamp": "2026-12-20 18:21 UTC",
   "text": "AI INCIDENTS \u2014 December 20, 2026 \u00b7 The Incident Register, day 49\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
+  "image": null
+ },
+ {
+  "layer": "INCIDENTS",
+  "layerKey": "incidents",
+  "timestamp": "2026-12-21 18:21 UTC",
+  "text": "AI INCIDENTS \u2014 December 21, 2026 \u00b7 The Incident Register, day 50\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
   "image": null
  }
 ]
