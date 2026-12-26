@@ -2,13 +2,6 @@
  {
   "layer": "INCIDENTS",
   "layerKey": "incidents",
-  "timestamp": "2026-11-20 18:21 UTC",
-  "text": "AI INCIDENTS \u2014 November 20, 2026 \u00b7 The Incident Register, day 19\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
-  "image": null
- },
- {
-  "layer": "INCIDENTS",
-  "layerKey": "incidents",
   "timestamp": "2026-11-21 18:21 UTC",
   "text": "AI INCIDENTS \u2014 November 21, 2026 \u00b7 The Incident Register, day 20\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
   "image": null
@@ -1559,5 +1552,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-26 14:16 UTC\nUSGS:\n\u2022 M5.5 \u2014 199 km N of Palu, Indonesia \ud83d\udccd 0.89\u00b0N, 119.93\u00b0E\n\u2022 M5.1 \u2014 0 km WNW of Yunjin, China \ud83d\udccd 29.08\u00b0N, 105.64\u00b0E\n\u2022 M4.9 \u2014 Mid-Indian Ridge \ud83d\udccd 28.60\u00b0S, 74.31\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-25 (location-specific, \ud83d\udccd 0.89\u00b0N, 119.93\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261226-1416.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261226-1416.mp4"
+ },
+ {
+  "layer": "CYBER",
+  "layerKey": "cyber",
+  "timestamp": "2026-12-26 18:16 UTC",
+  "text": "CYBER \u2014 2026-12-26 18:16 UTC\nBleepingComputer reports:\n\u2022 Reported: Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack\n  Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline.\n  \ud83d\udccd Florida (2026-12-26)\nSource: BleepingComputer\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-25 (location-specific, \ud83d\udccd 27.80\u00b0N, 81.70\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@WSBTV @HoustonPublicMedia",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-cyber-20261226-1816.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-cyber-20261226-1816.mp4"
  }
 ]
