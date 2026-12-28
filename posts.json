@@ -1,13 +1,5 @@
 [
  {
-  "layer": "RESPONDERS",
-  "layerKey": "responders",
-  "timestamp": "2026-11-25 18:16 UTC",
-  "text": "FIRST RESPONDERS \u2014 2026-11-25 18:16 UTC\nLive FEMA declarations:\n\u2022 Flood \u2014 FL (2026-11-24)\n\u2022 Explosion \u2014 IA (2026-11-24)\n\u2022 Hurricane \u2014 FL (2026-10-27)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-24 (location-specific, \ud83d\udccd 27.80\u00b0N, 81.70\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@WESH @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261125-1816.png",
-  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-responders-20261125-1816.mp4"
- },
- {
   "layer": "INCIDENTS",
   "layerKey": "incidents",
   "timestamp": "2026-11-25 18:21 UTC",
@@ -1566,5 +1558,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-28 02:16 UTC\nUSGS:\n\u2022 M5.8 \u2014 234 km WSW of Kavieng, Papua New Guinea \ud83d\udccd 3.50\u00b0S, 148.90\u00b0E\n\u2022 M5.8 \u2014 211 km SE of Lorengau, Papua New Guinea \ud83d\udccd 3.32\u00b0S, 148.68\u00b0E\n\u2022 M5.4 \u2014 124 km WNW of Ambon, Indonesia \ud83d\udccd 3.11\u00b0S, 127.22\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-27 (location-specific, \ud83d\udccd 3.50\u00b0S, 148.90\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WSBTV @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261228-0216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261228-0216.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-28 06:16 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-28 06:16 UTC\nUSGS:\n\u2022 M5.8 \u2014 234 km WSW of Kavieng, Papua New Guinea \ud83d\udccd 3.50\u00b0S, 148.90\u00b0E\n\u2022 M5.8 \u2014 211 km SE of Lorengau, Papua New Guinea \ud83d\udccd 3.32\u00b0S, 148.68\u00b0E\n\u2022 M5.3 \u2014 43 km NW of Fry, Greece \ud83d\udccd 35.64\u00b0N, 26.53\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-27 (location-specific, \ud83d\udccd 3.50\u00b0S, 148.90\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261228-0616.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261228-0616.mp4"
  }
 ]
