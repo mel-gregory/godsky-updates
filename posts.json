@@ -1,13 +1,5 @@
 [
  {
-  "layer": "RESPONDERS",
-  "layerKey": "responders",
-  "timestamp": "2026-11-26 18:16 UTC",
-  "text": "FIRST RESPONDERS \u2014 2026-11-26 18:16 UTC\nLive FEMA declarations:\n\u2022 Flood \u2014 FL (2026-11-24)\n\u2022 Explosion \u2014 IA (2026-11-24)\n\u2022 Hurricane \u2014 FL (2026-10-27)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-25 (location-specific, \ud83d\udccd 27.80\u00b0N, 81.70\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@WESH @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261126-1816.png",
-  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-responders-20261126-1816.mp4"
- },
- {
   "layer": "INCIDENTS",
   "layerKey": "incidents",
   "timestamp": "2026-11-26 18:21 UTC",
@@ -1566,5 +1558,13 @@
   "text": "CYBER \u2014 2026-12-29 02:16 UTC\nBleepingComputer reports:\n\u2022 Reported: Japan suspends some online services after My Number Portal breach\n  Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people.\n  \ud83d\udccd Japan (2026-12-28)\nSource: BleepingComputer\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-28 (location-specific, \ud83d\udccd 35.68\u00b0N, 139.69\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@WSBTV @HoustonPublicMedia",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-cyber-20261229-0216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-cyber-20261229-0216.mp4"
+ },
+ {
+  "layer": "EARTHQUAKES",
+  "layerKey": "earthquakes",
+  "timestamp": "2026-12-29 06:17 UTC",
+  "text": "EARTHQUAKES \u2014 2026-12-29 06:16 UTC\nUSGS:\n\u2022 M5.6 \u2014 295 km E of Levuka, Fiji \ud83d\udccd 17.99\u00b0S, 177.90\u00b0W\n\u2022 M5.3 \u2014 86 km SSW of Acajutla, El Salvador \ud83d\udccd 12.89\u00b0N, 90.18\u00b0W\n\u2022 M5.1 \u2014 61 km WSW of Ternate, Indonesia \ud83d\udccd 0.52\u00b0N, 126.90\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-28 (location-specific, \ud83d\udccd 17.99\u00b0S, 177.90\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @9NEWS @KUT @RedCross",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261229-0616.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261229-0617.mp4"
  }
 ]
