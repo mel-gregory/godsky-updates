@@ -2,14 +2,6 @@
  {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
-  "timestamp": "2026-11-26 22:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-11-26 22:16 UTC\nUSGS:\n\u2022 M5.7 \u2014 Revilla Gigedo Islands region \ud83d\udccd 19.81\u00b0N, 109.30\u00b0W\n\u2022 M5.5 \u2014 204 km S of Taliwang, Indonesia \ud83d\udccd 10.56\u00b0S, 117.20\u00b0E\n\u2022 M5.2 \u2014 265 km WNW of Houma, Tonga \ud83d\udccd 20.54\u00b0S, 177.76\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-25 (location-specific, \ud83d\udccd 19.81\u00b0N, 109.30\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261126-2216.png",
-  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261126-2216.mp4"
- },
- {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
   "timestamp": "2026-11-27 02:16 UTC",
   "text": "EARTHQUAKES \u2014 2026-11-27 02:16 UTC\nUSGS:\n\u2022 M5.7 \u2014 Revilla Gigedo Islands region \ud83d\udccd 19.81\u00b0N, 109.30\u00b0W\n\u2022 M5.5 \u2014 204 km S of Taliwang, Indonesia \ud83d\udccd 10.56\u00b0S, 117.20\u00b0E\n\u2022 M5.2 \u2014 265 km WNW of Houma, Tonga \ud83d\udccd 20.54\u00b0S, 177.76\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-26 (location-specific, \ud83d\udccd 19.81\u00b0N, 109.30\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261127-0216.png",
@@ -1567,5 +1559,13 @@
   "text": "EARTHQUAKES \u2014 2026-12-29 10:16 UTC\nUSGS:\n\u2022 M5.3 \u2014 86 km SSW of Acajutla, El Salvador \ud83d\udccd 12.89\u00b0N, 90.18\u00b0W\n\u2022 M5.1 \u2014 61 km WSW of Ternate, Indonesia \ud83d\udccd 0.52\u00b0N, 126.90\u00b0E\n\u2022 M5.0 \u2014 southern Mid-Atlantic Ridge \ud83d\udccd 14.21\u00b0S, 13.80\u00b0W\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-28 (location-specific, \ud83d\udccd 12.89\u00b0N, 90.18\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261229-1016.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261229-1016.mp4"
+ },
+ {
+  "layer": "CYBER",
+  "layerKey": "cyber",
+  "timestamp": "2026-12-29 14:16 UTC",
+  "text": "CYBER \u2014 2026-12-29 14:16 UTC\nThe Record reports:\n\u2022 Reported: Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach\n  \ud83d\udccd New York, NY (2026-12-29)\nSource: The Record\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-28 (location-specific, \ud83d\udccd 40.71\u00b0N, 74.00\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@WGN @WBEZ",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-cyber-20261229-1416.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-cyber-20261229-1416.mp4"
  }
 ]
