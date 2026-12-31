@@ -2,14 +2,6 @@
  {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
-  "timestamp": "2026-11-28 10:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-11-28 10:16 UTC\nUSGS:\n\u2022 M5.2 \u2014 93 km W of San Antonio de los Cobres, Argentina \ud83d\udccd 24.30\u00b0S, 67.24\u00b0W\n\u2022 M5.1 \u2014 73 km NNW of Ph\u00f4ngsali, Laos \ud83d\udccd 22.25\u00b0N, 101.75\u00b0E\n\u2022 M4.8 \u2014 167 km N of Hicks Bay, New Zealand \ud83d\udccd 36.09\u00b0S, 178.38\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-27 (location-specific, \ud83d\udccd 24.30\u00b0S, 67.24\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @KHOU @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261128-1016.png",
-  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261128-1016.mp4"
- },
- {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
   "timestamp": "2026-11-28 14:16 UTC",
   "text": "EARTHQUAKES \u2014 2026-11-28 14:16 UTC\nUSGS:\n\u2022 M6.7 \u2014 62 km NNW of Yelizovo, Russia \ud83d\udccd 53.72\u00b0N, 158.08\u00b0E\n\u2022 M5.2 \u2014 93 km W of San Antonio de los Cobres, Argentina \ud83d\udccd 24.30\u00b0S, 67.24\u00b0W\n\u2022 M5.1 \u2014 73 km NNW of Ph\u00f4ngsali, Laos \ud83d\udccd 22.25\u00b0N, 101.75\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-27 (location-specific, \ud83d\udccd 53.72\u00b0N, 158.08\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261128-1416.png",
@@ -1566,5 +1558,13 @@
   "text": "RESPIRATORY SURGE \u2014 RUSSIA \u2014 2026-12-31 10:16 UTC\nRussia recorded more than 1.1 million cases of acute respiratory infections, influenza and COVID-19 combined in Week 51 of 2026 (December 14\u201320), according to Rospotrebnadzor's statement of December 22, 2026.\nSource: Rospotrebnadzor (statement, December 22, 2026)\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-30 (location-specific, \ud83d\udccd 55.76\u00b0N, 37.62\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@HawaiiNewsNow @HPR",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-surge-20261231-1016.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-surge-20261231-1016.mp4"
+ },
+ {
+  "layer": "SURGE",
+  "layerKey": "surge",
+  "timestamp": "2026-12-31 14:16 UTC",
+  "text": "RESPIRATORY SURGE \u2014 RUSSIA \u2014 2026-12-31 14:16 UTC\nRussian health authorities registered more than 38,000 influenza cases in Week 51 of 2026 (December 14\u201320), a rise of 34.5% from the previous week. In the week's virological monitoring, influenza accounted for 55.4% of detected viruses \u2014 influenza A(H1N1) predominant \u2014 and SARS-CoV-2 accounted for 26.2% of detected viruses. Those percentages are shares of the viruses detected in monitoring, not shares of all reported cases.\nSource: Rospotrebnadzor (statement, December 22, 2026)\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-30 (location-specific, \ud83d\udccd 55.76\u00b0N, 37.62\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@HawaiiNewsNow @HPR",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-surge-20261231-1416.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-surge-20261231-1416.mp4"
  }
 ]
