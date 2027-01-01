@@ -1,13 +1,5 @@
 [
  {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
-  "timestamp": "2026-11-29 14:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-11-29 14:16 UTC\nUSGS:\n\u2022 M5.4 \u2014 170 km NW of Tobelo, Indonesia \ud83d\udccd 2.73\u00b0N, 126.85\u00b0E\n\u2022 M5.3 \u2014 central Mid-Atlantic Ridge \ud83d\udccd 8.24\u00b0N, 39.52\u00b0W\n\u2022 M5.2 \u2014 171 km NW of Tobelo, Indonesia \ud83d\udccd 2.86\u00b0N, 126.96\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-28 (location-specific, \ud83d\udccd 2.73\u00b0N, 126.85\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @WESH @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261129-1416.png",
-  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261129-1416.mp4"
- },
- {
   "layer": "RESPONDERS",
   "layerKey": "responders",
   "timestamp": "2026-11-29 18:16 UTC",
@@ -1565,5 +1557,13 @@
   "timestamp": "2027-01-01 18:21 UTC",
   "text": "AI INCIDENTS \u2014 January 1, 2027 \u00b7 The Incident Register, day 61\nThe register stands at 2 incident entries and 1 context record. Measured disclosure lags: median 84 days, longest 120 days, across 3 measured cases.\nNewest entry: IR-2026-002 \u2014 OpenAI, as disclosed by the developer. Disclosure lag recorded: 84 days (Medicare portal, incident 2026-06-18 to notification 2026-09-10); 120 days (Hospital-bed statistics, incident 2026-06-17 to public tracker 2026-10-15).\nRegistry coverage: AIID lists 2 of 2 entries; the OECD AI Incidents and Hazards Monitor lists 2 of 2 \u2014 checked against the live registries.\nThe register records serious AI incidents exactly as named sources published them. It makes no finding of its own and issues no warnings. Orbital Network operates no satellites or ground stations of its own.\nRegister: github.com/mel-gregory/orbital-record (incident-register/) \u00b7 Paper: doi.org/10.5281/zenodo.23886994\nLive broadcast of Planet Earth. Permanent record of its measurements.",
   "image": null
+ },
+ {
+  "layer": "SURGE",
+  "layerKey": "surge",
+  "timestamp": "2027-01-01 22:16 UTC",
+  "text": "RESPIRATORY SURGE \u2014 RUSSIA \u2014 2027-01-01 22:16 UTC\nIn Week 51 of 2026 (December 14\u201320), 564 schools across 47 Russian regions were fully closed, classes were suspended in 10,865 classrooms, and 112 preschool institutions in 30 regions were closed, according to Rospotrebnadzor's statement of December 22, 2026.\nSource: Rospotrebnadzor (statement, December 22, 2026)\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-31 (location-specific, \ud83d\udccd 55.76\u00b0N, 37.62\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@HawaiiNewsNow @HPR",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-surge-20270101-2216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-surge-20270101-2216.mp4"
  }
 ]
