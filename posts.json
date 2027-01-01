@@ -2,14 +2,6 @@
  {
   "layer": "EARTHQUAKES",
   "layerKey": "earthquakes",
-  "timestamp": "2026-11-29 02:16 UTC",
-  "text": "EARTHQUAKES \u2014 2026-11-29 02:16 UTC\nUSGS:\n\u2022 M6.7 \u2014 62 km NNW of Yelizovo, Russia \ud83d\udccd 53.70\u00b0N, 157.99\u00b0E\n\u2022 M5.5 \u2014 189 km N of Hicks Bay, New Zealand \ud83d\udccd 35.89\u00b0S, 178.38\u00b0E\n\u2022 M5.4 \u2014 170 km NW of Tobelo, Indonesia \ud83d\udccd 2.73\u00b0N, 126.85\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-28 (location-specific, \ud83d\udccd 53.70\u00b0N, 157.99\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261129-0216.png",
-  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-earthquakes-20261129-0216.mp4"
- },
- {
-  "layer": "EARTHQUAKES",
-  "layerKey": "earthquakes",
   "timestamp": "2026-11-29 06:16 UTC",
   "text": "EARTHQUAKES \u2014 2026-11-29 06:16 UTC\nUSGS:\n\u2022 M6.7 \u2014 62 km NNW of Yelizovo, Russia \ud83d\udccd 53.70\u00b0N, 157.99\u00b0E\n\u2022 M5.5 \u2014 189 km N of Hicks Bay, New Zealand \ud83d\udccd 35.89\u00b0S, 178.38\u00b0E\n\u2022 M5.4 \u2014 170 km NW of Tobelo, Indonesia \ud83d\udccd 2.73\u00b0N, 126.85\u00b0E\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-28 (location-specific, \ud83d\udccd 53.70\u00b0N, 157.99\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@USGS @AKNews @AKPM @RedCross",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-earthquakes-20261129-0616.png",
@@ -1566,5 +1558,13 @@
   "text": "RESPIRATORY SURGE \u2014 RUSSIA \u2014 2026-12-31 22:20 UTC\nRospotrebnadzor reports about 67 million people in Russia have been vaccinated under the seasonal influenza vaccination campaign \u2014 reported in the same December 22, 2026 statement that carried the Week 51 respiratory totals.\nSource: Rospotrebnadzor (statement, December 22, 2026)\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-30 (location-specific, \ud83d\udccd 55.76\u00b0N, 37.62\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@HawaiiNewsNow @HPR",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-surge-20261231-2220.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-surge-20261231-2220.mp4"
+ },
+ {
+  "layer": "SURGE",
+  "layerKey": "surge",
+  "timestamp": "2027-01-01 10:16 UTC",
+  "text": "RESPIRATORY SURGE \u2014 RUSSIA \u2014 2027-01-01 10:16 UTC\nRussia recorded more than 1.1 million cases of acute respiratory infections, influenza and COVID-19 combined in Week 51 of 2026 (December 14\u201320), according to Rospotrebnadzor's statement of December 22, 2026.\nSource: Rospotrebnadzor (statement, December 22, 2026)\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-31 (location-specific, \ud83d\udccd 55.76\u00b0N, 37.62\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@HawaiiNewsNow @HPR",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-surge-20270101-1016.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-surge-20270101-1016.mp4"
  }
 ]
