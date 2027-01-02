@@ -1,13 +1,5 @@
 [
  {
-  "layer": "RESPONDERS",
-  "layerKey": "responders",
-  "timestamp": "2026-11-29 18:16 UTC",
-  "text": "FIRST RESPONDERS \u2014 2026-11-29 18:16 UTC\nLive FEMA declarations:\n\u2022 Flood \u2014 FL (2026-11-26)\n\u2022 Explosion \u2014 IA (2026-11-24)\n\u2022 Flood \u2014 FL (2026-11-24)\nSource: FEMA OpenFEMA API\nImagery: NASA GIBS VIIRS true-color satellite, 2026-11-28 (location-specific, \ud83d\udccd 27.80\u00b0N, 81.70\u00b0W).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@WSBTV @HoustonPublicMedia @RedCross",
-  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-responders-20261129-1816.png",
-  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-responders-20261129-1816.mp4"
- },
- {
   "layer": "INCIDENTS",
   "layerKey": "incidents",
   "timestamp": "2026-11-29 18:21 UTC",
@@ -1565,5 +1557,13 @@
   "text": "RESPIRATORY SURGE \u2014 RUSSIA \u2014 2027-01-01 22:16 UTC\nIn Week 51 of 2026 (December 14\u201320), 564 schools across 47 Russian regions were fully closed, classes were suspended in 10,865 classrooms, and 112 preschool institutions in 30 regions were closed, according to Rospotrebnadzor's statement of December 22, 2026.\nSource: Rospotrebnadzor (statement, December 22, 2026)\nImagery: NASA GIBS VIIRS true-color satellite, 2026-12-31 (location-specific, \ud83d\udccd 55.76\u00b0N, 37.62\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@HawaiiNewsNow @HPR",
   "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-surge-20270101-2216.png",
   "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-surge-20270101-2216.mp4"
+ },
+ {
+  "layer": "SURGE",
+  "layerKey": "surge",
+  "timestamp": "2027-01-02 02:16 UTC",
+  "text": "RESPIRATORY SURGE \u2014 RUSSIA \u2014 2027-01-02 02:16 UTC\nRospotrebnadzor reports about 67 million people in Russia have been vaccinated under the seasonal influenza vaccination campaign \u2014 reported in the same December 22, 2026 statement that carried the Week 51 respiratory totals.\nSource: Rospotrebnadzor (statement, December 22, 2026)\nImagery: NASA GIBS VIIRS true-color satellite, 2027-01-01 (location-specific, \ud83d\udccd 55.76\u00b0N, 37.62\u00b0E).\nInfo only \u2014 not medical, legal, or emergency advice.\nhttps://godsky.net\nFind Orbital Network: godsky.net | Twitch: twitch.tv/godskynetwork | Facebook: fb.com/1351191578082391 | Bluesky: @godskynetwork.bsky.social | Instagram: @godskynetwork | Threads: @godskynetwork\n@HawaiiNewsNow @HPR",
+  "image": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/images/autopost-surge-20270102-0216.png",
+  "video": "https://raw.githubusercontent.com/mel-gregory/godsky-updates/main/videos/autopost-surge-20270102-0216.mp4"
  }
 ]
